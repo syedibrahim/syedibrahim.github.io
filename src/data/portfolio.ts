@@ -4,12 +4,12 @@ export const personalInfo = {
   company: "Wayfair",
   location: "Bengaluru, Karnataka, India",
   tagline:
-    "Building large-scale data platforms, streaming systems & data lineage at scale",
+    "Built data movement at Wayfair — now focused on data platform architecture, streaming systems & data lineage at scale",
   summary:
-    "Senior Software Engineer specializing in large-scale data platforms, streaming systems, data movement, metadata management, and data lineage. Known for combining deep technical knowledge with a practical focus on scalability, reliability, and operational excellence.",
+    "Senior Software Engineer at Wayfair, where I built data movement and now focus on data platform architecture: streaming systems, metadata management, and hybrid data lineage. Previously an SRE at PhonePe. Known for combining deep technical knowledge with a practical focus on scalability, reliability, and operational excellence.",
   linkedin: "https://www.linkedin.com/in/s-ibrahim/",
   github: "https://github.com/syedibrahim",
-  email: "siz998@gmail.com",
+  email: "hi.syedibrahim@gmail.com",
 };
 
 export interface Skill {
@@ -78,9 +78,9 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "LineageScript DSL",
+    title: "Hybrid Data Lineage Architecture & LineageScript DSL",
     description:
-      "Designed and developed a custom Domain Specific Language (DSL) with a technical RFC for transforming raw data lineage into architectural lineage. Built collaborative YAML and JSON specifications enabling teams to define and manage lineage declaratively.",
+      "Authored the RFC for Wayfair's hybrid data lineage strategy: end-to-end table- and column-level lineage across the data ecosystem, where uncurated Dataplex graphs inflate ~247 critical tables into 100K–150K nodes and column lineage silently drops on partition swaps across hundreds of GCP projects. The Active Hybrid design combines passive log/code parsing with push-based OpenLineage runtime events, reconciled in DataHub, to support data governance and automated data-contract enforcement. Also designed LineageScript, a DSL with declarative YAML/JSON specs transforming raw lineage into architectural lineage.",
     techStack: [
       "Custom DSL",
       "YAML",
@@ -89,9 +89,10 @@ export const projects: Project[] = [
       "Data Lineage",
     ],
     highlights: [
-      "Technical RFC authored and reviewed",
-      "Transforms raw lineage to architectural lineage",
-      "Collaborative specification design",
+      "~247 critical tables vs 100K–150K uncurated graph nodes",
+      "Active Hybrid: passive parsing + OpenLineage push, reconciled in DataHub",
+      "Governance, quality risk profiling & data-contract enforcement",
+      "LineageScript DSL: raw lineage to architectural lineage",
     ],
     icon: "git-branch",
   },
@@ -188,9 +189,40 @@ export const experiences: Experience[] = [
     achievements: [
       "Led platform modernization initiatives delivering significant infrastructure cost savings",
       "Designed and built LineageScript DSL for transforming raw data lineage into architectural lineage",
-      "Owned critical data movement and processing systems at enterprise scale",
+      "Built data movement at Wayfair as a senior engineer; now focused on data platform architecture",
       "Influenced architectural decisions across data engineering and governance domains",
       "Built expertise across Apache Beam, Dataflow, Kafka, Flink, DataHub, and cloud-native engineering",
+    ],
+  },
+  {
+    role: "Site Reliability Engineer 2",
+    company: "PhonePe",
+    period: "Jul 2023 – 2023+",
+    location: "Bengaluru, India",
+    description:
+      "Built and operated Azure cloud environments and network architecture for PhonePe, including Insurance and Stockbroking platforms.",
+    achievements: [
+      "Designed multi-hub hub-spoke architecture in Azure, separating data-centre and third-party/external connectivity",
+      "Built custom BGP route advertisement for spoke routes to external vendors using Azure Route Server and FRR",
+      "Automated infrastructure deployment and configuration with Terraform, Ansible, and SaltStack",
+      "Pioneered single-click subscription provisioning using Azure Blueprints, deploying core infrastructure within minutes",
+      "Worked extensively on Aerospike across environments, including topology evaluation and custom monitoring",
+      "Led SRE coordination for a planned disaster-recovery drill for Insurance",
+    ],
+  },
+  {
+    role: "Site Reliability Engineer",
+    company: "PhonePe",
+    period: "Jul 2020 – Jun 2023",
+    location: "Bengaluru, India",
+    description:
+      "Built internal platforms and automation for reliability, network operations, and access management.",
+    achievements: [
+      "Built a User Management System with FastAPI, React, and MySQL — system design, database design, and backend development",
+      "Automated VPN provisioning with F5 BIG-IP, Ansible, and Python, integrated with the User Management System",
+      "Developed NetOps/SRE tooling for automation, reliability, DCIM, IPAM, and monitoring",
+      "Automated network fabric bootstrap and deployment with Python, Ansible, DCIM/IPAM, and LibreNMS",
+      "Worked across JunOS firewalls, Cumulus OS switches, and BGP with FRRouting",
     ],
   },
 ];

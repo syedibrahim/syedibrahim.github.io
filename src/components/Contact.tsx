@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Mail, ArrowUpRight, MessageSquare } from "lucide-react";
+import { Mail, ArrowUpRight, MessageSquare, FileDown } from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "@/components/Icons";
 import { personalInfo } from "@/data/portfolio";
 
@@ -33,6 +33,15 @@ const contactLinks = [
     color: "from-accent-600/15 to-accent-900/30",
     borderColor: "hover:border-accent-700/40",
     textColor: "text-accent-400",
+  },
+  {
+    label: "Resume",
+    href: "/resume.pdf",
+    icon: <FileDown size={20} />,
+    description: "Download PDF",
+    color: "from-primary-600/15 to-primary-900/30",
+    borderColor: "hover:border-primary-700/40",
+    textColor: "text-primary-400",
   },
 ];
 
@@ -66,7 +75,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
           {contactLinks.map((link, idx) => (
             <motion.a
               key={link.label}
