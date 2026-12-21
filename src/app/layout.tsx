@@ -15,6 +15,7 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://syedibrahim.pages.dev"),
   title: "Syed Ibrahim | Senior Software Engineer",
   description:
     "Senior Software Engineer specializing in large-scale data platforms, streaming systems, data lineage, and cloud-native engineering. Building data infrastructure at Wayfair.",
@@ -36,6 +37,8 @@ export const metadata: Metadata = {
     description:
       "Building large-scale data platforms, streaming systems & data lineage at scale.",
     type: "website",
+    url: "https://syedibrahim.pages.dev",
+    siteName: "Syed Ibrahim",
     locale: "en_US",
   },
   twitter: {

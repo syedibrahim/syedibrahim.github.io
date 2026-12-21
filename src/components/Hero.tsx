@@ -1,14 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, MapPin } from "lucide-react";
+import { ArrowDown, Download, MapPin } from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "@/components/Icons";
 import { personalInfo } from "@/data/portfolio";
 import PipelineBackground from "@/components/PipelineBackground";
 import Typewriter from "@/components/Typewriter";
 
 const specialties = [
-  "Large-Scale Data Platforms",
+  "Data Platform Architecture",
+  "Built Data Movement @ Wayfair",
   "Streaming & CDC Pipelines",
   "Data Lineage at Scale",
   "Cloud-Native Engineering",
@@ -88,7 +89,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.45 }}
-          className="flex items-center justify-center gap-4"
+          className="flex flex-wrap items-center justify-center gap-4"
         >
           <motion.a
             whileHover={{ scale: 1.05 }}
@@ -111,6 +112,16 @@ export default function Hero() {
           >
             <GithubIcon size={16} />
             GitHub
+          </motion.a>
+          <motion.a
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.97 }}
+            href="/resume.pdf"
+            download
+            className="inline-flex items-center gap-2 px-6 py-3 bg-slate-800/50 hover:bg-slate-700/50 text-slate-300 rounded-lg font-medium text-sm border border-slate-700/50 hover:border-slate-600/50 transition-colors"
+          >
+            <Download size={16} />
+            Resume
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.05 }}
