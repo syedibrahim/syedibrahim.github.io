@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4704 >>
+stream
+BT /F2 22 Tf 50 772 Td (Syed Ibrahim) Tj ET
+BT /F2 11 Tf 50 756 Td (Senior Software Engineer - Data Platforms, Streaming & Lineage) Tj ET
+BT /F1 9 Tf 50 743 Td (Bengaluru, India | hi.syedibrahim@gmail.com | linkedin.com/in/s-ibrahim |) Tj ET
+BT /F1 9 Tf 50 730 Td (github.com/syedibrahim | syedibrahim.pages.dev) Tj ET
+BT /F2 12 Tf 50 702 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 50 688 Td (Senior Software Engineer at Wayfair, where I built data movement and now focus on data platform) Tj ET
+BT /F1 10 Tf 50 674 Td (architecture: streaming systems, CDC pipelines, metadata management, and hybrid data lineage at) Tj ET
+BT /F1 10 Tf 50 660 Td (enterprise scale. Previously an SRE at PhonePe, building Azure infrastructure, network) Tj ET
+BT /F1 10 Tf 50 646 Td (architecture, and automation. I build data systems with a reliability mindset - observable,) Tj ET
+BT /F1 10 Tf 50 632 Td (automated, and boring to operate.) Tj ET
+BT /F2 12 Tf 50 606 Td (EXPERIENCE) Tj ET
+BT /F2 10.5 Tf 50 590 Td (Senior Software Engineer \(Software Engineer III\), Wayfair - Dec 2023 - Present, Bengaluru) Tj ET
+BT /F1 10 Tf 62 576 Td (- Built data movement at Wayfair as a senior engineer; current focus is data platform) Tj ET
+BT /F1 10 Tf 74 562 Td (architecture.) Tj ET
+BT /F1 10 Tf 62 548 Td (- Authored the RFC for Wayfair's hybrid data lineage strategy - end-to-end table- and column-) Tj ET
+BT /F1 10 Tf 74 534 Td (level lineage where uncurated Dataplex graphs inflate ~247 critical tables into) Tj ET
+BT /F1 10 Tf 74 520 Td (100,000-150,000 nodes, column lineage silently drops on partition swaps and complex SQL, and) Tj ET
+BT /F1 10 Tf 74 506 Td (coverage gaps span hundreds of GCP projects.) Tj ET
+BT /F1 10 Tf 62 492 Td (- Designed the recommended Active Hybrid architecture: passive log/code parsing for baseline) Tj ET
+BT /F1 10 Tf 74 478 Td (coverage plus push-based OpenLineage runtime events, reconciled in DataHub, supporting) Tj ET
+BT /F1 10 Tf 74 464 Td (governance, quality risk profiling, and automated data-contract enforcement.) Tj ET
+BT /F1 10 Tf 62 450 Td (- Designed LineageScript, a DSL using declarative YAML/JSON specs to transform raw lineage) Tj ET
+BT /F1 10 Tf 74 436 Td (into architectural lineage.) Tj ET
+BT /F1 10 Tf 62 422 Td (- Architected real-time streaming and CDC pipelines for near-real-time data movement across) Tj ET
+BT /F1 10 Tf 74 408 Td (distributed systems \(Kafka, Flink, Beam, Dataflow, Dataproc\).) Tj ET
+BT /F1 10 Tf 62 394 Td (- Led platform modernisation initiatives delivering significant infrastructure cost savings;) Tj ET
+BT /F1 10 Tf 74 380 Td (developed metadata, data-quality, and governance capabilities across the data ecosystem.) Tj ET
+BT /F2 10.5 Tf 50 358 Td (Site Reliability Engineer 2, PhonePe - Jul 2023 - Nov 2023, Bengaluru) Tj ET
+BT /F1 10 Tf 62 344 Td (- Built and operated Azure cloud environments and network architecture, including for) Tj ET
+BT /F1 10 Tf 74 330 Td (Insurance and Stockbroking platforms.) Tj ET
+BT /F1 10 Tf 62 316 Td (- Designed multi-hub hub-spoke architecture separating data-centre and third-party/external) Tj ET
+BT /F1 10 Tf 74 302 Td (connectivity; built custom BGP route advertisement for spoke routes to external vendors) Tj ET
+BT /F1 10 Tf 74 288 Td (using Azure Route Server and FRR.) Tj ET
+BT /F1 10 Tf 62 274 Td (- Pioneered single-click subscription provisioning with Azure Blueprints, deploying core) Tj ET
+BT /F1 10 Tf 74 260 Td (infrastructure within minutes.) Tj ET
+BT /F1 10 Tf 62 246 Td (- Automated infrastructure with Terraform, Ansible, and SaltStack; worked extensively on) Tj ET
+BT /F1 10 Tf 74 232 Td (Aerospike topologies and custom monitoring; led SRE coordination for a planned Insurance) Tj ET
+BT /F1 10 Tf 74 218 Td (disaster-recovery drill.) Tj ET
+BT /F2 10.5 Tf 50 196 Td (Site Reliability Engineer, PhonePe - Jul 2020 - Jun 2023, Bengaluru) Tj ET
+BT /F1 10 Tf 62 182 Td (- Built a User Management System with FastAPI, React, and MySQL - system design, database) Tj ET
+BT /F1 10 Tf 74 168 Td (design, and backend development.) Tj ET
+BT /F1 10 Tf 62 154 Td (- Automated VPN provisioning with F5 BIG-IP, Ansible, and Python, integrated with the User) Tj ET
+BT /F1 10 Tf 74 140 Td (Management System.) Tj ET
+BT /F1 10 Tf 62 126 Td (- Developed NetOps/SRE tooling for automation, reliability, DCIM, IPAM, and monitoring;) Tj ET
+BT /F1 10 Tf 74 112 Td (automated network fabric bootstrap with Python, Ansible, DCIM/IPAM, and LibreNMS.) Tj ET
+BT /F1 10 Tf 62 98 Td (- Worked across JunOS firewalls, Cumulus OS switches, and BGP with FRRouting.) Tj ET
+BT /F2 12 Tf 50 72 Td (SKILLS) Tj ET
+BT /F1 10 Tf 50 58 Td (Data & streaming: Apache Beam, Kafka, Flink, Google Dataflow, Dataproc, CDC architectures) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 465 >>
+stream
+BT /F1 10 Tf 50 786 Td (Governance: DataHub, Dataplex, OpenLineage, data lineage, metadata management, data quality) Tj ET
+BT /F1 10 Tf 50 772 Td (Cloud & infrastructure: GCP, Azure, Kubernetes, Docker, Terraform, Ansible, SaltStack, CI/CD) Tj ET
+BT /F1 10 Tf 50 758 Td (Languages & tools: Python, Java, SQL, YAML/JSON specs, Git) Tj ET
+BT /F2 12 Tf 50 732 Td (EDUCATION) Tj ET
+BT /F1 10 Tf 50 718 Td (B.Tech, Computer Science & Engineering - Jain University) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000005212 00000 n 
+0000005348 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5864
+%%EOF
